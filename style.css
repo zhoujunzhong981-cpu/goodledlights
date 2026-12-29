@@ -241,7 +241,36 @@ html[lang=en] .brand{gap:8px}
 .card[data-id=units] .frame img{padding-inline:3%}
 .card[data-id=t8-five] .frame img{position:absolute;width:76%;height:auto;top:9%;left:-32%;mix-blend-mode:multiply;transform-origin:50% 0;transform:rotate(-66deg)}
 .card[data-id=t8-five]:hover .frame img{transform:rotate(-66deg) scale(1.04)}
-.mainphoto[data-photo=tent] img{object-fit:contain}
+.mainphoto[data-photo=smart-grow-tent] img,.product-photo[data-photo=smart-grow-tent] img{object-fit:contain;background:white}
+.tent-feature{scroll-margin-top:20px}
+.tent-feature .frame{background:#f5f6f6}
+.tent-feature .frame img{object-fit:contain;mix-blend-mode:multiply;padding-block:8px}
+.tent-feature .tent-facts{display:flex;align-items:stretch;gap:clamp(13px,2vw,30px);margin-top:8px;font-size:.9rem;line-height:1.35}
+.tent-facts>span{display:flex;flex-direction:column;gap:2px}
+.tent-facts>span+span{border-left:1px solid #ccddd2;padding-left:clamp(13px,2vw,30px)}
+.tent-facts b{font-size:1.55rem;color:var(--deep);font-weight:650;font-variant-numeric:tabular-nums}
+@media(min-width:961px){
+ .tent-feature{grid-column:1/-1;display:grid;grid-template-columns:32% 1fr;align-items:center;border-radius:15px;background:linear-gradient(115deg,#f6f8f5,#edf6ef)}
+ .tent-feature .frame{aspect-ratio:auto;height:clamp(266px,22vw,310px);background:transparent}
+ .tent-feature .frame img{padding-block:17px}
+ .tent-feature .tag{background:transparent;color:var(--body);right:auto;left:10px}
+ .tent-feature .card-info{gap:10px;padding:0 88px 0 10px}
+ .tent-feature .card-info strong{font-size:clamp(1.65rem,2.1vw,2.12rem)}
+ .tent-feature .tent-summary{font-size:1.05rem;max-width:37em;text-wrap:pretty}
+ .tent-feature .card-info .i{top:calc(50% - 22px);right:28px;width:44px;height:44px;padding:9px;background:#fff}
+ .tent-feature:hover .card-info .i{background:var(--green)}
+}
+@media(min-width:546px) and (max-width:960px){
+ .tent-feature .tent-facts{display:none}
+}
+@media(max-width:545px){
+ .tent-feature .frame{aspect-ratio:1.15;background:#f0f6f1}
+ .tent-feature .tent-facts{gap:14px;font-size:.83rem;margin-top:7px}
+ .tent-feature .card-info{padding-right:0}
+ .tent-feature .card-info strong{padding-right:35px}
+ .tent-feature .tent-summary{text-wrap:pretty}
+ .tent-feature .tent-facts b{font-size:1.35rem}
+}
 #variants{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
 #variants button{border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:.94rem}
 #variants button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
