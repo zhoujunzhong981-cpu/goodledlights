@@ -4,6 +4,142 @@ const $ = q => document.querySelector(q);
 const all = q => [...document.querySelectorAll(q)];
 const products = [
   {
+    "id": "tent",
+    "group": "growing",
+    "name": [
+      "室内智能种植帐篷",
+      "Smart indoor grow tent"
+    ],
+    "short": [
+      "系统分析作物图像，自动调节灯光光谱，并根据实时监测数据调节水肥供应和空调。",
+      "The system adjusts the light spectrum using crop images. Sensor readings guide irrigation, nutrient dosing and air conditioning."
+    ],
+    "desc": [
+      "4 个摄像头采集作物图像。系统分析图像后，自动调节 10 条植物灯的光谱，并根据实时监测数据控制灌溉、施肥和空调。",
+      "Four cameras capture images of the crop. The system analyzes these images to adjust the spectrum of 10 light bars. It uses real-time sensor readings to control irrigation, nutrient dosing and air conditioning."
+    ],
+    "specs": [
+      [
+        [
+          "种植孔",
+          "Planting sites"
+        ],
+        [
+          "每管 8 孔，共 32 孔",
+          "8 per pipe, 32 in total"
+        ]
+      ],
+      [
+        [
+          "帐篷标称尺寸",
+          "Nominal tent size"
+        ],
+        [
+          "1200 × 1200 × 2000 mm",
+          "1200 × 1200 × 2000 mm"
+        ]
+      ],
+      [
+        [
+          "种植架",
+          "Growing rack"
+        ],
+        [
+          "1230 × 630 × 1930 mm",
+          "1230 × 630 × 1930 mm"
+        ]
+      ],
+      [
+        [
+          "水肥管",
+          "Grow pipes"
+        ],
+        [
+          "4 条，单管长 1210 mm，直径 50 mm",
+          "4 pipes, each 1210 mm long and 50 mm in diameter"
+        ]
+      ],
+      [
+        [
+          "循环水泵",
+          "Circulation pump"
+        ],
+        [
+          "标配",
+          "Included"
+        ]
+      ],
+      [
+        [
+          "水肥盆",
+          "Growing tray"
+        ],
+        [
+          "600 × 1175 × 75 mm",
+          "600 × 1175 × 75 mm"
+        ]
+      ],
+      [
+        [
+          "水箱",
+          "Reservoir"
+        ],
+        [
+          "520 × 220 × 310 mm",
+          "520 × 220 × 310 mm"
+        ]
+      ],
+      [
+        [
+          "控制机箱",
+          "Control enclosure"
+        ],
+        [
+          "500 × 400 × 200 mm",
+          "500 × 400 × 200 mm"
+        ]
+      ],
+      [
+        [
+          "实时监测",
+          "Monitoring kits"
+        ],
+        [
+          "7 类监测设备，各 1 套",
+          "7 kits, one per category"
+        ]
+      ],
+      [
+        [
+          "营养液与环境",
+          "Nutrients and climate"
+        ],
+        [
+          "pH、电导率（EC）、温湿度、二氧化碳浓度",
+          "pH, electrical conductivity (EC), temperature and humidity, CO₂ concentration"
+        ]
+      ],
+      [
+        [
+          "光照与能耗",
+          "Light and energy"
+        ],
+        [
+          "照度、光合光子通量密度（PPFD）、用电量",
+          "Illuminance, photosynthetic photon flux density (PPFD) and energy use"
+        ]
+      ]
+    ],
+    "ask": [
+      "安装前请核对净空。帐篷标称边长为 1200 mm，种植架长 1230 mm，水肥管长 1210 mm。请先确认帐篷内部可用空间、种植架摆放方向及管路位置。",
+      "Check clearance before installation. The tent is nominally 1200 mm wide, the rack is 1230 mm long and each pipe is 1210 mm long. Confirm the internal clearance, rack orientation and pipe routing."
+    ],
+    "images": [
+      "smart-grow-tent"
+    ],
+    "page": 9
+  },
+  {
     "id": "t8",
     "name": [
       "30 W 三路 T8 植物灯",
@@ -1090,7 +1226,7 @@ const products = [
       "rack-model",
       "canopy-ppfd"
     ],
-    "page": 9
+    "page": 10
   },
   {
     "id": "container",
@@ -1103,8 +1239,8 @@ const products = [
       "Fit the container, racks and aisle to your space and crop."
     ],
     "desc": [
-      "根据可用空间、作物和计划日产量定制保温冷藏集装箱，确定种植架布局与操作通道宽度。叶菜水培区可循环供给营养液，并按区域设置补光时段。详见产品册第 10 页。",
-      "We size the insulated, refrigerated container and plan the rack layout and aisle width around your available space, crop and daily harvest target. For leafy greens, the system recirculates nutrient solution and lets you schedule lighting by zone. See page 10 of the catalogue."
+      "根据可用空间、作物和计划日产量定制保温冷藏集装箱，确定种植架布局与操作通道宽度。叶菜水培区可循环供给营养液，并按区域设置补光时段。详见产品册第 11 页。",
+      "We size the insulated, refrigerated container and plan the rack layout and aisle width around your available space, crop and daily harvest target. For leafy greens, the system recirculates nutrient solution and lets you schedule lighting by zone. See page 11 of the catalogue."
     ],
     "specs": [
       [
@@ -1169,7 +1305,7 @@ const products = [
       "vertical",
       "barley-trays"
     ],
-    "page": 10
+    "page": 11
   },
   {
     "id": "barley",
@@ -1237,7 +1373,7 @@ const products = [
       "barley",
       "container-interior"
     ],
-    "page": 10
+    "page": 11
   }
 ];
 const photos = {
@@ -1247,8 +1383,8 @@ const photos = {
       "Hydroponic racks"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "nursery": {
@@ -1257,8 +1393,8 @@ const photos = {
       "Seedling research"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "greenhouse": {
@@ -1267,8 +1403,8 @@ const photos = {
       "Greenhouse lighting"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "linear": {
@@ -1277,8 +1413,8 @@ const photos = {
       "Linear grow light detail"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "detail": {
@@ -1287,8 +1423,8 @@ const photos = {
       "LED rows and end cap"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "ppfd": {
@@ -1307,8 +1443,8 @@ const photos = {
       "Circular grow light"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "test": {
@@ -1317,8 +1453,8 @@ const photos = {
       "Fixture test"
     ],
     "credit": [
-      "工厂视频 · AI 增强",
-      "AI-enhanced workshop footage"
+      "",
+      ""
     ]
   },
   "array": {
@@ -1327,8 +1463,8 @@ const photos = {
       "LED array"
     ],
     "credit": [
-      "工厂视频 · AI 增强",
-      "AI-enhanced workshop footage"
+      "",
+      ""
     ]
   },
   "mobile": {
@@ -1337,8 +1473,8 @@ const photos = {
       "Mobile controls"
     ],
     "credit": [
-      "工厂视频 · AI 增强",
-      "AI-enhanced workshop footage"
+      "",
+      ""
     ]
   },
   "controls": {
@@ -1347,8 +1483,8 @@ const photos = {
       "Control cabinet exterior"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "cabinet": {
@@ -1367,8 +1503,8 @@ const photos = {
       "Container farm interior"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "vertical": {
@@ -1377,8 +1513,8 @@ const photos = {
       "Leafy greens on stacked racks"
     ],
     "credit": [
-      "AI 示意图",
-      "AI illustration"
+      "示意图",
+      "Illustration"
     ]
   },
   "model": {
@@ -1407,8 +1543,8 @@ const photos = {
       "Assembly benches"
     ],
     "credit": [
-      "工厂视频 · AI 增强",
-      "AI-enhanced workshop footage"
+      "",
+      ""
     ]
   },
   "materials": {
@@ -1417,8 +1553,8 @@ const photos = {
       "Materials storage"
     ],
     "credit": [
-      "工厂视频 · AI 增强",
-      "AI-enhanced workshop footage"
+      "",
+      ""
     ]
   },
   "t8-demo": {
@@ -1590,6 +1726,16 @@ const photos = {
       "场景示意图",
       "Illustration"
     ]
+  },
+  "smart-grow-tent": {
+    "title": [
+      "室内智能种植帐篷",
+      "Smart indoor grow tent"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
   }
 };
 const scenes = [
@@ -1721,6 +1867,7 @@ function openProduct(id){
  product.showModal();product.scrollTop=0;
 }
 all('.card').forEach(b=>b.onclick=()=>openProduct(b.dataset.id));
+$('#tent-specs').onclick=()=>openProduct('tent');
 function stepProduct(dir){
  const n=current.images.length;
  showProductPhoto((imgIndex+dir+n)%n);
@@ -1741,7 +1888,7 @@ function showPlan(i){
   button.setAttribute('aria-expanded',String(j===i));
   document.getElementById(button.getAttribute('aria-controls')).hidden=j!==i;
  });
- picture($('.mainphoto'),['nursery','vertical','barley-trays','tent'][i]);
+ picture($('.mainphoto'),['nursery','vertical','barley-trays','smart-grow-tent'][i]);
 }
 all('.scenarios h3 button').forEach((b,i)=>b.onclick=()=>{
  if(b.getAttribute('aria-expanded')==='true'){
@@ -1782,7 +1929,7 @@ function localize(){
  const chosen=interest.value;
  document.documentElement.lang=lang?'en':'zh-CN';
  document.title=t(['亦欧星球 | 植物照明与智慧种植系统',originalTitle]);
- desc.content=t(['查看亦欧星球 30 W 三路和 36 W 五路 T8 植物灯、80 W UFO 灯、8 路和 16 路控制柜、多层智能种植机与集装箱植物工厂，下载中英文手册。',originalDesc]);
+ desc.content=t(['查看亦欧星球 30 W 三路和 36 W 五路 T8 植物灯、80 W UFO 灯、8 路和 16 路控制柜、室内智能种植帐篷、多层智能种植机与集装箱植物工厂，下载中英文手册。',originalDesc]);
  trans.forEach(([el,pair])=>el.textContent=t(pair));interest.value=chosen;
  labels.forEach(([el,pair])=>el.setAttribute('aria-label',t(pair)));
  hints.forEach(([el,pair])=>el.placeholder=t(pair));
