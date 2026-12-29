@@ -6,12 +6,12 @@ const products = [
   {
     "id": "t8",
     "name": [
-      "T8 线性植物灯",
-      "T8 LED grow light"
+      "30 W 三路 T8 植物灯",
+      "30 W three-channel T8"
     ],
     "short": [
-      "为多层种植架补光，白光、红光和蓝光可独立调节",
-      "Adjust white, red and blue light independently on growing racks."
+      "白光、红光和蓝光独立调节，适合育苗架和多层种植架。",
+      "Adjust white, red and blue light separately on each growing rack."
     ],
     "desc": [
       "这款线性灯采用双排灯珠，适合安装在育苗架或多层种植架上。从育苗到开花，可按作物需求调整光色比例、亮度和每日光照时长。",
@@ -145,89 +145,341 @@ const products = [
     ],
     "group": "lighting",
     "images": [
-      "linear",
       "detail",
-      "ppfd"
-    ]
+      "t8-demo",
+      "linear",
+      "canopy-ppfd"
+    ],
+    "page": 2
   },
   {
-    "id": "round",
+    "id": "t8-five",
+    "group": "lighting",
     "name": [
-      "圆形植物灯",
-      "Circular LED grow light"
+      "36 W 五路 T8 植物灯",
+      "36 W five-channel T8"
     ],
     "short": [
-      "为种植区补光，用手机调节亮度和光色",
-      "Fine-tune brightness and colour for your crops from your phone."
+      "在白、红、蓝光之外，单独调节紫光和远红光。",
+      "Control violet and far-red light as well as white, red and blue."
     ],
     "desc": [
-      "圆形灯盘上的灯珠排成同心圆，可通过手机调节亮度和各色光的比例。选型时，我们会根据种植面积和安装高度与您确认灯具规格。",
-      "The LEDs are arranged in concentric rings, and you can adjust brightness and colour balance from your phone. We’ll confirm the fixture specifications based on your growing area and mounting height."
+      "五路光源均可在 0–100% 之间独立调节。用手机、电脑或 PLC 设置各生长阶段的光色比例、亮度和每日补光时长。",
+      "Dim each of the five channels independently from 0 to 100%. Use a phone, computer or PLC to set the light mix, brightness and daily schedule for each growth stage."
     ],
     "specs": [
       [
         [
-          "灯珠布局",
-          "LED layout"
+          "型号",
+          "Model"
         ],
         [
-          "同心环排列",
-          "Concentric rings"
+          "T8Yo-DIM-RWB544",
+          "T8Yo-DIM-RWB544"
         ]
       ],
       [
         [
-          "调节方式",
-          "Control"
+          "额定功率",
+          "Rated power"
         ],
         [
-          "手机调光",
-          "Phone control"
+          "36 W",
+          "36 W"
         ]
       ],
       [
         [
-          "调节项目",
-          "Adjustments"
+          "灯具长度",
+          "Length"
         ],
         [
-          "亮度与各色光通道",
-          "Brightness and colour channels"
+          "1.2 m",
+          "1.2 m"
         ]
       ],
       [
         [
-          "型号与功率",
-          "Model and wattage"
+          "光源通道",
+          "LED channels"
         ],
         [
-          "按项目单独确认",
-          "Confirmed for each project"
+          "白光 4000 K、红光 660 nm、蓝光 450 nm、紫光、远红光",
+          "White 4000 K, red 660 nm, blue 450 nm, violet and far-red"
+        ]
+      ],
+      [
+        [
+          "光合光子通量（PPF）",
+          "Photon output (PPF)"
+        ],
+        [
+          "72 μmol/s",
+          "72 μmol/s"
+        ]
+      ],
+      [
+        [
+          "光合光子效率（PPE）",
+          "Photon efficacy (PPE)"
+        ],
+        [
+          "2.0 μmol/J",
+          "2.0 μmol/J"
+        ]
+      ],
+      [
+        [
+          "发光角度",
+          "Beam angle"
+        ],
+        [
+          "120°",
+          "120°"
+        ]
+      ],
+      [
+        [
+          "防护等级",
+          "IP rating"
+        ],
+        [
+          "IP65",
+          "IP65"
+        ]
+      ],
+      [
+        [
+          "外形尺寸",
+          "Dimensions"
+        ],
+        [
+          "1200 × 32 × 35 mm (±2 mm)",
+          "1200 × 32 × 35 mm (±2 mm)"
+        ]
+      ],
+      [
+        [
+          "材质与净重",
+          "Materials and weight"
+        ],
+        [
+          "铝合金与 PC，320 g",
+          "Aluminium alloy and PC, 320 g"
+        ]
+      ],
+      [
+        [
+          "整灯色温与显色指数",
+          "Fixture CCT and CRI"
+        ],
+        [
+          "5000 K / Ra 80",
+          "5000 K / Ra 80"
+        ]
+      ],
+      [
+        [
+          "光通量与发光效率",
+          "Output and efficacy"
+        ],
+        [
+          "3960 lm / 110 lm/W",
+          "3960 lm / 110 lm/W"
+        ]
+      ],
+      [
+        [
+          "频率与功率因数",
+          "Frequency and PF"
+        ],
+        [
+          "50/60 Hz / 0.6",
+          "50/60 Hz / 0.6"
+        ]
+      ],
+      [
+        [
+          "控制接口",
+          "Control interfaces"
+        ],
+        [
+          "Bluetooth Mesh、RS-485 Modbus RTU",
+          "Bluetooth Mesh, RS-485 Modbus RTU"
         ]
       ]
     ],
     "ask": [
-      "请告诉我们您种什么作物、每盏灯需要覆盖多大面积，以及预计的安装高度。",
-      "Please share your crop, the area each fixture needs to cover and the planned mounting height."
+      "请说明需要独立调节的光色、每日补光时段及现有控制设备。",
+      "Tell us which channels you need to control, your daily schedule and the controller you use."
+    ],
+    "images": [
+      "t8-five",
+      "rack-lighting",
+      "rack-model",
+      "canopy-ppfd"
+    ],
+    "page": 3
+  },
+  {
+    "id": "round",
+    "name": [
+      "80 W UFO 可调光谱植物灯",
+      "80 W UFO grow light"
+    ],
+    "short": [
+      "灯盘直径 330 mm，可用手机分组调节光色与亮度。",
+      "Group the 330 mm fixtures in the app to set colour and brightness."
+    ],
+    "desc": [
+      "在手机应用中选择灯组，按生长阶段设定白光、红光和蓝光的比例及每日补光时长。总亮度与红光强度均可在 0–100% 之间调节。",
+      "Choose a group in the app and set the white, red and blue mix and daily lighting hours for each growth stage. Overall brightness and red intensity each adjust from 0 to 100%."
+    ],
+    "specs": [
+      [
+        [
+          "产品型号",
+          "Model"
+        ],
+        [
+          "UFO-Yo-DIM-RWB20",
+          "UFO-Yo-DIM-RWB20"
+        ]
+      ],
+      [
+        [
+          "额定功率",
+          "Rated power"
+        ],
+        [
+          "80 W",
+          "80 W"
+        ]
+      ],
+      [
+        [
+          "交流输入",
+          "AC input"
+        ],
+        [
+          "110–240 V · 50/60 Hz",
+          "110–240 V · 50/60 Hz"
+        ]
+      ],
+      [
+        [
+          "直径 × 高度",
+          "Diameter × height"
+        ],
+        [
+          "330 mm × 31.5 mm",
+          "330 mm × 31.5 mm"
+        ]
+      ],
+      [
+        [
+          "发光角度",
+          "Beam angle"
+        ],
+        [
+          "120°",
+          "120°"
+        ]
+      ],
+      [
+        [
+          "白光",
+          "White"
+        ],
+        [
+          "4000 K",
+          "4000 K"
+        ]
+      ],
+      [
+        [
+          "红光 / 蓝光",
+          "Red / blue"
+        ],
+        [
+          "660 nm / 450 nm",
+          "660 nm / 450 nm"
+        ]
+      ],
+      [
+        [
+          "控制方式",
+          "Control"
+        ],
+        [
+          "手机应用、电脑或 PLC",
+          "Mobile app, PC or PLC"
+        ]
+      ],
+      [
+        [
+          "通信协议",
+          "Communication"
+        ],
+        [
+          "蓝牙 Mesh、RS-485 Modbus RTU",
+          "Bluetooth Mesh, RS-485 Modbus RTU"
+        ]
+      ],
+      [
+        [
+          "灯体与透镜",
+          "Housing and lens"
+        ],
+        [
+          "铝合金灯体、PC 透镜",
+          "Aluminium alloy housing, polycarbonate lens"
+        ]
+      ],
+      [
+        [
+          "防护等级",
+          "IP rating"
+        ],
+        [
+          "IP65",
+          "IP65"
+        ]
+      ],
+      [
+        [
+          "质保期限",
+          "Warranty"
+        ],
+        [
+          "2 年",
+          "2 years"
+        ]
+      ]
+    ],
+    "ask": [
+      "请提供作物种类、种植区长宽、灯具到冠层的距离和目标光照强度，方便我们估算灯具数量与间距。详见产品册第 5 页。",
+      "For a lighting plan, share your crop, the length and width of the growing area, the distance from the lights to the canopy and your target light level. See page 5 of the catalogue."
     ],
     "group": "lighting",
     "images": [
-      "circular",
+      "ufo-80",
       "greenhouse",
       "test",
       "array",
       "mobile"
-    ]
+    ],
+    "page": 5
   },
   {
     "id": "control",
     "name": [
-      "植物灯分区控制柜",
-      "Grow light control cabinet"
+      "8 路植物灯光谱控制柜",
+      "8-circuit spectrum cabinet"
     ],
     "short": [
-      "为育苗区和成株区分别设置补光时段",
-      "Set separate lighting schedules for seedlings and mature plants."
+      "整柜最大负载 3 kW，可分区控制三路或五路光谱灯。",
+      "Set separate schedules for three- or five-channel lights, up to 3 kW in total."
     ],
     "desc": [
       "在触摸屏上将灯具分组，为每个区域设置开关时间和循环任务。通过手机或网页可查看实时和历史数据，监测项目取决于已安装的传感器。",
@@ -236,42 +488,102 @@ const products = [
     "specs": [
       [
         [
-          "现场操作",
-          "Local control"
+          "控制路数",
+          "Circuits"
         ],
         [
-          "触摸屏分组与状态查看",
-          "Touchscreen grouping and status checks"
+          "8",
+          "8"
         ]
       ],
       [
         [
-          "照明计划",
-          "Lighting schedule"
+          "整柜最大负载",
+          "Max. total load"
         ],
         [
-          "分区定时与循环控制",
-          "Timers and repeating cycles by zone"
+          "3 kW",
+          "3 kW"
+        ]
+      ],
+      [
+        [
+          "输入电压",
+          "Input voltage"
+        ],
+        [
+          "110–240 V",
+          "110–240 V"
+        ]
+      ],
+      [
+        [
+          "柜体尺寸",
+          "Dimensions"
+        ],
+        [
+          "600 × 500 × 220 mm",
+          "600 × 500 × 220 mm"
+        ]
+      ],
+      [
+        [
+          "防护等级",
+          "IP rating"
+        ],
+        [
+          "IP65",
+          "IP65"
+        ]
+      ],
+      [
+        [
+          "分区设置",
+          "Lighting zones"
+        ],
+        [
+          "用触摸屏分组，设置定时和循环任务",
+          "Group lights on the touchscreen and set timers and repeating cycles."
+        ]
+      ],
+      [
+        [
+          "三路光谱灯具",
+          "3-channel lights"
+        ],
+        [
+          "白光、红光、蓝光",
+          "White, red and blue"
+        ]
+      ],
+      [
+        [
+          "五路光谱灯具",
+          "5-channel lights"
+        ],
+        [
+          "白光、红光、蓝光、远红光、紫光",
+          "White, red, blue, far-red and violet"
+        ]
+      ],
+      [
+        [
+          "单灯功率示例",
+          "Fixture examples"
+        ],
+        [
+          "15 W、24 W、36 W、80 W、200 W",
+          "15 W, 24 W, 36 W, 80 W and 200 W"
         ]
       ],
       [
         [
           "远程监测",
-          "Remote monitoring"
+          "Monitoring"
         ],
         [
-          "手机或网页查看传感器数据",
-          "Sensor readings on mobile or web"
-        ]
-      ],
-      [
-        [
-          "温室选配",
-          "Greenhouse option"
-        ],
-        [
-          "另配环境控制柜联动水泵、风机和空调",
-          "Separate cabinet for pumps, fans and climate control"
+          "手机或网页可查看实时数据和历史记录。环境数据取决于所装传感器。",
+          "View live data and history on a phone or in a browser. Readings depend on the sensors installed."
         ]
       ]
     ],
@@ -281,8 +593,423 @@ const products = [
     ],
     "group": "control",
     "images": [
-      "controls",
+      "spectrum-8",
       "cabinet"
+    ],
+    "page": 6
+  },
+  {
+    "id": "remote",
+    "group": "control",
+    "name": [
+      "16 路物联网远程控制柜",
+      "16-circuit remote cabinet"
+    ],
+    "short": [
+      "整柜最大负载 20 kW，可远程控制温室照明、通风和供水。",
+      "Control lights, ventilation and pumps remotely, up to 20 kW in total."
+    ],
+    "desc": [
+      "通过手机或电脑启停温室设备。接入 RS-485 传感器后，还可远程查看环境数据。",
+      "Switch greenhouse equipment on and off from a phone or computer. Connect RS-485 sensors to monitor environmental readings remotely."
+    ],
+    "specs": [
+      [
+        [
+          "控制路数",
+          "Circuits"
+        ],
+        [
+          "16",
+          "16"
+        ]
+      ],
+      [
+        [
+          "整柜最大负载",
+          "Max. total load"
+        ],
+        [
+          "20 kW",
+          "20 kW"
+        ]
+      ],
+      [
+        [
+          "输入电压",
+          "Input voltage"
+        ],
+        [
+          "220 V",
+          "220 V"
+        ]
+      ],
+      [
+        [
+          "柜体尺寸",
+          "Dimensions"
+        ],
+        [
+          "1600 × 600 × 370 mm",
+          "1600 × 600 × 370 mm"
+        ]
+      ],
+      [
+        [
+          "防护等级",
+          "IP rating"
+        ],
+        [
+          "IP65",
+          "IP65"
+        ]
+      ],
+      [
+        [
+          "控制端",
+          "Control devices"
+        ],
+        [
+          "手机、电脑",
+          "Phone or computer"
+        ]
+      ],
+      [
+        [
+          "通信与监测",
+          "Communication"
+        ],
+        [
+          "支持 MQTT，通过 RS-485 接入传感器",
+          "MQTT support and RS-485 sensor connections"
+        ]
+      ],
+      [
+        [
+          "可控设备",
+          "Equipment"
+        ],
+        [
+          "植物灯、空调、大棚顶窗、新风系统、水泵、卷帘机和循环水泵",
+          "Grow lights, air conditioners, roof vents, fresh-air systems, water pumps, curtain motors and circulation pumps"
+        ]
+      ]
+    ],
+    "ask": [
+      "请列出需单独启停的设备、各台设备的功率与电压，以及所用的传感器。",
+      "List the devices that need separate switching, their power and voltage ratings, and the sensors in use."
+    ],
+    "images": [
+      "remote-16"
+    ],
+    "page": 7
+  },
+  {
+    "id": "units",
+    "group": "growing",
+    "name": [
+      "多层智能种植机",
+      "Multi-tier growing units"
+    ],
+    "short": [
+      "二至五层可选，提供 18–72 个种植位，另有 76 个育苗位。",
+      "Choose from 18 to 72 growing sites, plus a separate nursery with 76 sites."
+    ],
+    "desc": [
+      "每个种植层有 18 个种植位。底层独立育苗区另有 76 个育苗位，不计入种植位总数。选择下方款式可查看对应尺寸。",
+      "Each growing tier has 18 sites. A separate nursery at the base holds 76 seedlings. Select a model to see its dimensions."
+    ],
+    "specs": [
+      [
+        [
+          "输入电压",
+          "Input voltage"
+        ],
+        [
+          "110–240 V",
+          "110–240 V"
+        ]
+      ],
+      [
+        [
+          "喷雾与循环",
+          "Misting and circulation"
+        ],
+        [
+          "定时喷雾，循环水泵可定时运行",
+          "Timed misting and a timer-controlled circulation pump"
+        ]
+      ]
+    ],
+    "ask": [
+      "请告诉我们种植的作物、场地净高及所需的种植位数量。",
+      "Please share your crop, available height and the number of growing sites you need."
+    ],
+    "images": [
+      "growing-units",
+      "unit-2",
+      "unit-3",
+      "unit-4",
+      "unit-5"
+    ],
+    "page": 8,
+    "variants": [
+      {
+        "id": "unit-2",
+        "name": [
+          "二层智能种植机",
+          "Two-tier growing unit"
+        ],
+        "specs": [
+          [
+            [
+              "二层种植机",
+              "Two-tier unit"
+            ],
+            [
+              "1 个种植层",
+              "1 growing tier"
+            ]
+          ],
+          [
+            [
+              "种植位总数",
+              "Total growing sites"
+            ],
+            [
+              "18 个",
+              "18"
+            ]
+          ],
+          [
+            [
+              "底层育苗位",
+              "Seedling sites at base"
+            ],
+            [
+              "76 个",
+              "76"
+            ]
+          ],
+          [
+            [
+              "长 × 宽 × 高",
+              "L × W × H"
+            ],
+            [
+              "811 × 433 × 1616 mm",
+              "811 × 433 × 1616 mm"
+            ]
+          ],
+          [
+            [
+              "种植区净高",
+              "Growing clearance"
+            ],
+            [
+              "839 mm，适合较高作物",
+              "839 mm for taller crops"
+            ]
+          ],
+          [
+            [
+              "育苗区净高",
+              "Nursery clearance"
+            ],
+            [
+              "210 mm",
+              "210 mm"
+            ]
+          ],
+          [
+            [
+              "托盘侧边高",
+              "Tray side height"
+            ],
+            [
+              "63 mm",
+              "63 mm"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "unit-3",
+        "name": [
+          "三层智能种植机",
+          "Three-tier growing unit"
+        ],
+        "specs": [
+          [
+            [
+              "三层种植机",
+              "Three-tier unit"
+            ],
+            [
+              "2 个种植层",
+              "2 growing tiers"
+            ]
+          ],
+          [
+            [
+              "种植位总数",
+              "Total growing sites"
+            ],
+            [
+              "36 个",
+              "36"
+            ]
+          ],
+          [
+            [
+              "底层育苗位",
+              "Seedling sites at base"
+            ],
+            [
+              "76 个",
+              "76"
+            ]
+          ],
+          [
+            [
+              "估算长 × 宽 × 高",
+              "Estimated L × W × H"
+            ],
+            [
+              "811 × 433 × 1679 mm，安装前核实",
+              "811 × 433 × 1679 mm. Check before installation."
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "unit-4",
+        "name": [
+          "四层智能种植机",
+          "Four-tier growing unit"
+        ],
+        "specs": [
+          [
+            [
+              "四层种植机",
+              "Four-tier unit"
+            ],
+            [
+              "3 个种植层",
+              "3 growing tiers"
+            ]
+          ],
+          [
+            [
+              "种植位总数",
+              "Total growing sites"
+            ],
+            [
+              "54 个",
+              "54"
+            ]
+          ],
+          [
+            [
+              "底层育苗位",
+              "Seedling sites at base"
+            ],
+            [
+              "76 个",
+              "76"
+            ]
+          ],
+          [
+            [
+              "估算长 × 宽 × 高",
+              "Estimated L × W × H"
+            ],
+            [
+              "811 × 433 × 1742 mm，安装前核实",
+              "811 × 433 × 1742 mm. Check before installation."
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "unit-5",
+        "name": [
+          "五层智能种植机",
+          "Five-tier growing unit"
+        ],
+        "specs": [
+          [
+            [
+              "五层种植机",
+              "Five-tier unit"
+            ],
+            [
+              "4 个种植层",
+              "4 growing tiers"
+            ]
+          ],
+          [
+            [
+              "种植位总数",
+              "Total growing sites"
+            ],
+            [
+              "72 个",
+              "72"
+            ]
+          ],
+          [
+            [
+              "底层育苗位",
+              "Seedling sites at base"
+            ],
+            [
+              "76 个",
+              "76"
+            ]
+          ],
+          [
+            [
+              "长 × 宽 × 高",
+              "L × W × H"
+            ],
+            [
+              "811 × 433 × 1805 mm",
+              "811 × 433 × 1805 mm"
+            ]
+          ],
+          [
+            [
+              "适用作物",
+              "Crop"
+            ],
+            [
+              "分层种植叶菜",
+              "Leafy greens on four tiers"
+            ]
+          ],
+          [
+            [
+              "育苗区净高",
+              "Nursery clearance"
+            ],
+            [
+              "210 mm",
+              "210 mm"
+            ]
+          ],
+          [
+            [
+              "托盘侧边高",
+              "Tray side height"
+            ],
+            [
+              "63 mm",
+              "63 mm"
+            ]
+          ]
+        ]
+      }
     ]
   },
   {
@@ -359,23 +1086,25 @@ const products = [
     "images": [
       "hydroponics",
       "vertical",
-      "model",
-      "ppfd"
-    ]
+      "rack-lighting",
+      "rack-model",
+      "canopy-ppfd"
+    ],
+    "page": 9
   },
   {
     "id": "container",
     "name": [
-      "集装箱植物工厂",
-      "Hydroponic container farm"
+      "集装箱式移动植物工厂",
+      "Container farm"
     ],
     "short": [
-      "在保温集装箱内集成种植架、补光与灌溉",
-      "Combine growing racks, LED lights and irrigation in an insulated container."
+      "按场地尺寸和作物需求定制舱体、种植架及操作通道。",
+      "Fit the container, racks and aisle to your space and crop."
     ],
     "desc": [
-      "以保温冷藏集装箱为舱体，根据作物和现场水电条件安排种植架、灯具和灌溉设备。种植叶菜时可循环供给营养液，按区域设置光照时长。",
-      "We lay out racks, lights and irrigation inside an insulated refrigerated container to suit your crop and available utilities. For leafy greens, the system recirculates nutrient solution and lets you set daily lighting hours by zone."
+      "根据可用空间、作物和计划日产量定制保温冷藏集装箱，确定种植架布局与操作通道宽度。叶菜水培区可循环供给营养液，并按区域设置补光时段。详见产品册第 10 页。",
+      "We size the insulated, refrigerated container and plan the rack layout and aisle width around your available space, crop and daily harvest target. For leafy greens, the system recirculates nutrient solution and lets you schedule lighting by zone. See page 10 of the catalogue."
     ],
     "specs": [
       [
@@ -386,6 +1115,16 @@ const products = [
         [
           "保温冷藏集装箱",
           "Insulated refrigerated container"
+        ]
+      ],
+      [
+        [
+          "尺寸与布局",
+          "Sizing and layout"
+        ],
+        [
+          "按场地定制舱体尺寸、种植架布局和通道宽度",
+          "Custom dimensions, rack layout and aisle width"
         ]
       ],
       [
@@ -420,14 +1159,17 @@ const products = [
       ]
     ],
     "ask": [
-      "请提供作物品种、目标日产量、安装地点和现场供水供电条件。",
-      "Please share your crop, target daily harvest, installation location and available water and power supplies."
+      "请提供可用空间的长、宽、高，作物品种、计划日产量及现场供水和供电条件。",
+      "Please send the available length, width and height, your crop, daily harvest target and details of your water and power supplies."
     ],
     "group": "growing",
     "images": [
+      "container-interior",
       "container",
-      "vertical"
-    ]
+      "vertical",
+      "barley-trays"
+    ],
+    "page": 10
   },
   {
     "id": "barley",
@@ -436,8 +1178,8 @@ const products = [
       "Hydroponic barley fodder system"
     ],
     "short": [
-      "用多层托盘和定时喷灌分批培育大麦苗",
-      "Grow barley fodder in successive batches with stacked trays and timed irrigation."
+      "多层托盘配合定时喷灌，可分批播种和采收大麦苗。",
+      "Stagger harvests with stacked trays and timed spray irrigation."
     ],
     "desc": [
       "在多层托盘中分批播种大麦，配合定时喷灌、通风和温湿度调控培育大麦苗。根据牧场每天的鲜草需求安排各批次的播种和采收时间。",
@@ -491,9 +1233,11 @@ const products = [
     ],
     "group": "growing",
     "images": [
+      "barley-trays",
       "barley",
-      "container"
-    ]
+      "container-interior"
+    ],
+    "page": 10
   }
 ];
 const photos = {
@@ -676,14 +1420,185 @@ const photos = {
       "工厂视频 · AI 增强",
       "AI-enhanced workshop footage"
     ]
+  },
+  "t8-demo": {
+    "title": [
+      "线性植物灯点亮效果",
+      "Linear lights in operation"
+    ],
+    "credit": [
+      "演示",
+      "Demonstration"
+    ]
+  },
+  "t8-five": {
+    "title": [
+      "五路 T8 双排灯珠与端盖",
+      "Five-channel T8 LED rows and end cap"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "ufo-80": {
+    "title": [
+      "80 W UFO 灯盘",
+      "80 W UFO LED array"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "spectrum-8": {
+    "title": [
+      "8 路光谱控制柜内部",
+      "Inside the 8-circuit spectrum cabinet"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "remote-16": {
+    "title": [
+      "16 路物联网远程控制柜",
+      "16-circuit remote control cabinet"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "growing-units": {
+    "title": [
+      "二至五层智能种植机",
+      "Two- to five-tier growing units"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "unit-2": {
+    "title": [
+      "二层智能种植机",
+      "Two-tier growing unit"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "unit-3": {
+    "title": [
+      "三层智能种植机",
+      "Three-tier growing unit"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "unit-4": {
+    "title": [
+      "四层智能种植机",
+      "Four-tier growing unit"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "unit-5": {
+    "title": [
+      "五层智能种植机",
+      "Five-tier growing unit"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "tent": {
+    "title": [
+      "室内种植帐篷",
+      "Indoor grow tent"
+    ],
+    "credit": [
+      "场景示意图",
+      "Illustration"
+    ]
+  },
+  "tent-detail": {
+    "title": [
+      "帐篷观察窗与通风口",
+      "Viewing window and ventilation port"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ]
+  },
+  "barley-trays": {
+    "title": [
+      "多层水培大麦牧草",
+      "Barley fodder on stacked trays"
+    ],
+    "credit": [
+      "",
+      ""
+    ]
+  },
+  "container-interior": {
+    "title": [
+      "种植舱内部",
+      "Container farm interior"
+    ],
+    "credit": [
+      "",
+      ""
+    ]
+  },
+  "rack-model": {
+    "title": [
+      "多层种植架布局",
+      "Multi-tier rack layout"
+    ],
+    "credit": [
+      "三维模型",
+      "3D model"
+    ]
+  },
+  "canopy-ppfd": {
+    "title": [
+      "冠层 PPFD 分布",
+      "Canopy PPFD distribution"
+    ],
+    "credit": [
+      "仿真示例",
+      "Simulation"
+    ]
+  },
+  "rack-lighting": {
+    "title": [
+      "育苗架补光",
+      "Seedling rack lighting"
+    ],
+    "credit": [
+      "场景示意图",
+      "Illustration"
+    ]
   }
 };
 const scenes = [
   {image:'hydroponics', title:[['植物照明与','智慧种植系统'],['Grow lights &','indoor farms']], intro:['从育苗架补光到整舱水培，亦欧提供可调光谱植物灯、分区控制柜和移动种植设备。','From seedling racks to container farms, we build adjustable LED grow lights, lighting controls and hydroponic systems.'],action:['探索产品','Explore products'],filter:'all'},
-  {image:'nursery',title:[['育苗补光','分区独立调节'],['Lighting for','seedling racks']],intro:['用 T8 线性植物灯调节白光、红光和蓝光的比例，再按育苗区和成株区分别设置每天的光照时长。','Adjust white, red and blue channels on the T8 lights. Set separate lighting schedules for seedlings and mature plants.'],action:['查看植物灯','View lights'],filter:'lighting'},
+  {image:'nursery',title:[['育苗补光','分区独立调节'],['Lighting for','seedling racks']],intro:['三路 T8 可调白、红、蓝光，五路款还可调紫光和远红光。育苗区与成株区可以分别设置补光时段。','Choose a three-channel T8 for white, red and blue light, or add violet and far-red with the five-channel model.'],action:['查看植物灯','View lights'],filter:'lighting'},
   {image:'greenhouse',title:[['温室补光','手机调节光色'],['Lighting for','greenhouses']],intro:['通过手机调节圆形植物灯的亮度与光色。告诉我们作物种类、覆盖面积和安装高度，方便选配灯具。','Control the brightness and colour of circular grow lights from your phone. We can help size your fixtures for the crop and mounting height.'],action:['查看植物灯','View lights'],filter:'lighting'}
 ];
 const langParam=new URLSearchParams(location.search).get('lang');
+let chosenTier = null;
 let lang = langParam==='zh'?0:1, scene=0, application=0, current=null, imgIndex=0;
 const t=pair=>pair[lang];
 const imgURL=key=> 'images/'+key+'.webp';
@@ -761,23 +1676,48 @@ function showProductPhoto(i){
  imgIndex=i;
  picture($('.product-photo'),current.images[i]);
  all('#thumbs button').forEach((b,j)=>press(b,j===i));
+ if(current.variants){
+  chosenTier = current.variants[i-1] || null;
+  all('#variants button').forEach((b,j)=>press(b,j===i));
+  const rows=chosenTier ? chosenTier.specs : current.variants.map(v=>[
+   v.specs[0][0],[v.specs[1][1][0]+'种植位',v.specs[1][1][1]+' growing sites']
+  ]);
+  renderSpecs([...rows,...current.specs]);
+ }
 }
-function openProduct(id){
- current=byID(id);
- $('#product-title').textContent=t(current.name);
- $('#desc').textContent=t(current.desc);$('#ask').textContent=t(current.ask);
- $('#kind').textContent={lighting:'Grow lights',control:'Lighting controls',growing:'Indoor farming'}[current.group];
- $('#spec').replaceChildren(...current.specs.map(pair=>{
+function renderSpecs(specs){
+ $('#spec').replaceChildren(...specs.map(pair=>{
    const row=document.createElement('div');
    ['dt','dd'].forEach((el,i)=>row.append(Object.assign(document.createElement(el),{textContent:t(pair[i])})));
    return row;
  }));
+}
+function openProduct(id){
+ current=byID(id);
+ chosenTier=null;
+ $('#product-title').textContent=t(current.name);
+ $('#desc').textContent=t(current.desc);$('#ask').textContent=t(current.ask);
+ $('#kind').textContent=t({lighting:['植物照明','Grow lights'],control:['智能控制','Controls'],growing:['种植系统','Growing systems']}[current.group]);
+ const link=$('#spec-pdf');
+ link.href=pdfURL(lang?'en':'zh')+'#page='+current.page;
+ link.textContent=t(['查看手册第 '+current.page+' 页 ↗','Catalogue · page '+current.page+' ↗']);
+ const options=$('#variants');
+ options.hidden=!current.variants;
+ options.replaceChildren();
+ if(current.variants){
+  [t(['全系列','All']),...current.variants.map((_,i)=>t([(i+2)+' 层',(i+2)+' tiers']))].forEach((name,i)=>{
+   const b=document.createElement('button');
+   b.textContent=name;
+   b.onclick=()=>showProductPhoto(i);
+   options.append(b);
+  });
+ }else renderSpecs(current.specs);
  $('#thumbs').replaceChildren(...current.images.map((key,i)=>{
    const b=document.createElement('button'),img=new Image();
    img.src=imgURL(key);img.alt='';b.setAttribute('aria-label',caption(key));b.append(img);b.onclick=()=>showProductPhoto(i);
    return b;
  }));
- $('#thumbs').hidden=current.images.length<2;showProductPhoto(0);
+ $('#thumbs').hidden=current.images.length<2 || !!current.variants;showProductPhoto(0);
  product.showModal();product.scrollTop=0;
 }
 all('.card').forEach(b=>b.onclick=()=>openProduct(b.dataset.id));
@@ -790,7 +1730,7 @@ product.addEventListener('keydown',e=>{
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();stepProduct(e.key==='ArrowRight'?1:-1)}
 });
 $('#select-product').onclick=()=>{
- product.close();interest.value=current.id;makeDraft();
+ product.close();interest.value=chosenTier?.id || current.id;makeDraft();
  if(location.hash!=='#contact')location.hash='contact';
  else $('#contact').scrollIntoView();
  interest.focus({preventScroll:true});
@@ -801,7 +1741,7 @@ function showPlan(i){
   button.setAttribute('aria-expanded',String(j===i));
   document.getElementById(button.getAttribute('aria-controls')).hidden=j!==i;
  });
- picture($('.mainphoto'),['nursery','vertical','barley'][i]);
+ picture($('.mainphoto'),['nursery','vertical','barley-trays','tent'][i]);
 }
 all('.scenarios h3 button').forEach((b,i)=>b.onclick=()=>{
  if(b.getAttribute('aria-expanded')==='true'){
@@ -810,7 +1750,7 @@ all('.scenarios h3 button').forEach((b,i)=>b.onclick=()=>{
  }else showPlan(i);
 });
 function makeDraft(){
- const item=byID(interest.value),name=item?t(item.name):t(['种植项目','a growing project']);
+ const name=interest.value ? interest.selectedOptions[0].textContent : t(['种植项目','a growing project']);
  const qty=$('#quantity').value.trim(), msg=$('#message').value.trim();
  const lines=[t(['周先生，您好！我想咨询'+name+'。','Hello Zhou, I would like to discuss '+name+'.'])];
  if(qty)lines.push(t(['数量或面积','Quantity or area'])+'  '+qty);
@@ -842,7 +1782,7 @@ function localize(){
  const chosen=interest.value;
  document.documentElement.lang=lang?'en':'zh-CN';
  document.title=t(['亦欧星球 | 植物照明与智慧种植系统',originalTitle]);
- desc.content=t(['亦欧星球提供可调光谱 LED 植物灯、分区控制柜、多层水培架和集装箱种植系统。查看 T8 灯具参数、应用方案并下载中英文产品手册。',originalDesc]);
+ desc.content=t(['查看亦欧星球 30 W 三路和 36 W 五路 T8 植物灯、80 W UFO 灯、8 路和 16 路控制柜、多层智能种植机与集装箱植物工厂，下载中英文手册。',originalDesc]);
  trans.forEach(([el,pair])=>el.textContent=t(pair));interest.value=chosen;
  labels.forEach(([el,pair])=>el.setAttribute('aria-label',t(pair)));
  hints.forEach(([el,pair])=>el.placeholder=t(pair));
