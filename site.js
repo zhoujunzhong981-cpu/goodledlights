@@ -1745,7 +1745,7 @@ const scenes = [
 ];
 const langParam=new URLSearchParams(location.search).get('lang');
 let chosenTier = null;
-let lang = langParam==='zh'?0:1, scene=0, application=0, current=null, imgIndex=0;
+let lang = langParam==='zh'||(langParam!=='en'&&document.documentElement.lang.startsWith('zh'))?0:1, scene=0, application=0, current=null, imgIndex=0;
 const t=pair=>pair[lang];
 const imgURL=key=> 'images/'+key+'.webp';
 const pdfURL=code=> 'catalogues/yiou-'+code+'.pdf';
@@ -1838,7 +1838,9 @@ function renderSpecs(specs){
    return row;
  }));
 }
+const productURL=id=>'product-'+id+t(['-zh.html','-en.html']);
 function openProduct(id){
+ $('#product-page').href=productURL(id);
  current=byID(id);
  chosenTier=null;
  $('#product-title').textContent=t(current.name);
@@ -1866,7 +1868,14 @@ function openProduct(id){
  $('#thumbs').hidden=current.images.length<2 || !!current.variants;showProductPhoto(0);
  product.showModal();product.scrollTop=0;
 }
-all('.card').forEach(b=>b.onclick=()=>openProduct(b.dataset.id));
+function normalClick(e){
+ return !e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&!e.button;
+}
+all('.card').forEach(b=>b.onclick=e=>{
+ if(!normalClick(e))return;
+ e.preventDefault();
+ openProduct(b.dataset.id);
+});
 $('#tent-specs').onclick=()=>openProduct('tent');
 function stepProduct(dir){
  const n=current.images.length;
@@ -1920,16 +1929,21 @@ $('#copy').onclick=async()=>{
  const notice=$('#notice');notice.textContent=copied?t(['微信号码已复制','WeChat number copied']):number;notice.classList.add('on');
  clearTimeout(timer);timer=setTimeout(()=>notice.classList.remove('on'),2600);
 };
-const trans=all('[data-zh]').map(n=>[n,[n.dataset.zh,n.textContent]]);
-const labels=all('[data-zh-label]').map(n=>[n,[n.dataset.zhLabel,n.getAttribute('aria-label')]]);
-const hints=all('[data-zh-placeholder]').map(n=>[n,[n.dataset.zhPlaceholder,n.placeholder]]);
-const originalTitle=document.title;
-const desc=$('meta[name=description]'),originalDesc=desc.content;
+const trans=all('[data-zh]').map(n=>[n,[n.dataset.zh,n.dataset.en??n.textContent]]);
+const labels=all('[data-zh-label]').map(n=>[n,[n.dataset.zhLabel,n.dataset.enLabel??n.getAttribute('aria-label')]]);
+const hints=all('[data-zh-placeholder]').map(n=>[n,[n.dataset.zhPlaceholder,n.dataset.enPlaceholder??n.placeholder]]);
 function localize(){
  const chosen=interest.value;
  document.documentElement.lang=lang?'en':'zh-CN';
- document.title=t(['亦欧星球 | 植物照明与智慧种植系统',originalTitle]);
- desc.content=t(['查看亦欧星球 30 W 三路和 36 W 五路 T8 植物灯、80 W UFO 灯、8 路和 16 路控制柜、室内智能种植帐篷、多层智能种植机与集装箱植物工厂，下载中英文手册。',originalDesc]);
+ document.title=t(["亦欧星球 | 植物照明与智慧种植系统", "Yiou Network | LED Grow Lights & Indoor Farming Systems"]);
+ const description=t(["了解亦欧星球的三路与五路 T8 植物灯、80 W UFO 植物灯、智能控制柜、室内种植帐篷、多层水培架和集装箱植物工厂。查看产品参数，下载中英文选型手册。", "Compare Yiou LED grow lights, lighting controls, smart grow tents, hydroponic racks and container farms. View specifications and download the product catalogue."]);
+ $('meta[name=description]').content=description;
+ $('meta[property="og:title"]').content=document.title;
+ $('meta[property="og:description"]').content=description;
+ const canonical=$('link[hreflang="'+(lang?'en':'zh-Hans')+'"]').href;
+ $('link[rel=canonical]').href=canonical;
+ $('meta[property="og:url"]').content=canonical;
+ $('#language').href=lang?'zh.html':'./';
  trans.forEach(([el,pair])=>el.textContent=t(pair));interest.value=chosen;
  labels.forEach(([el,pair])=>el.setAttribute('aria-label',t(pair)));
  hints.forEach(([el,pair])=>el.placeholder=t(pair));
@@ -1938,14 +1952,29 @@ function localize(){
  $('#catalogue').href=pdfURL(lang?'en':'zh');
  $('#catalogue').download=t(['Yiou-产品选型手册.pdf','Yiou-Grow-Lights-and-Indoor-Farms.pdf']);
  all('.gallery button').forEach(button=>picture(button,button.dataset.photo,true));
- all('.card').forEach(b=>b.querySelector('img').alt=caption(b.dataset.image));
+ all('.card').forEach(b=>{
+  b.querySelector('img').alt=caption(b.dataset.image);
+  b.href=productURL(b.dataset.id);
+ });
  updateScene();showPlan(application);makeDraft();track();
 }
-$('#language').onclick=()=>{
- lang=1-lang;localize();
- if(location.protocol.startsWith('http')){
-  const url=new URL(location.href);url.searchParams.set('lang',lang?'en':'zh');history.replaceState(null,'',url);
- }
+function updateAddress(){
+ if(!/^https?:$/.test(location.protocol))return;
+ const url=new URL(lang?'./':'zh.html',location.href);
+ url.search=location.search;
+ url.searchParams.delete('lang');
+ url.hash=location.hash;
+ history.replaceState(null,'',url);
+}
+$('#language').onclick=e=>{
+ if(!normalClick(e))return;
+ e.preventDefault();
+ lang=1-lang;
+ localize();
+ updateAddress();
 };
+const wanted=new URLSearchParams(location.search).get('interest');
+if(wanted&&[...interest.options].some(o=>o.value===wanted))interest.value=wanted;
 localize();
+if(langParam==='en'||langParam==='zh')updateAddress();
 })();

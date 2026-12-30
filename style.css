@@ -274,11 +274,11 @@ html[lang=en] .brand{gap:8px}
 #variants{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
 #variants button{border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:.94rem}
 #variants button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
-#spec-pdf{display:table;margin-top:14px}
+#product-page,#spec-pdf{display:table;margin-top:14px}
 #spec dd,.detail-text{overflow-wrap:anywhere;min-width:0}
 #thumbs img{object-fit:contain;background:#f4f6f4}
 #downloads .note{max-width:26em}
-@media(max-width:740px){#variants button{padding:6px 9px;font-size:.89rem}#spec-pdf{margin-inline:auto}}
+@media(max-width:740px){#variants button{padding:6px 9px;font-size:.89rem}#product-page,#spec-pdf{margin-inline:auto}}
 @media(max-width:960px){html[lang=en] .brand span{font-size:1.5rem}html[lang=en] .brand small{font-size:.53rem}}
 @media(max-width:740px){
  html[lang=en] .brand span{font-size:1.35rem}html[lang=en] .brand small{font-size:.47rem}html[lang=en] .brand{gap:5px}
