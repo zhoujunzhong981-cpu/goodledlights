@@ -341,3 +341,25 @@ html[lang=en] .supplier strong{font-size:clamp(1.12rem,1.68vw,1.67rem);letter-sp
  html[lang=en] .hero .buttons{gap:8px}
  html[lang=en] .hero .buttons .btn{padding-inline:8px;gap:4px}
 }
+
+/* Hero rotation and the white-background cabinet photograph */
+#rotation{width:34px;height:34px;margin-left:5px;border-radius:50%;color:var(--deep)}
+#rotation::before{content:none}
+#rotation:hover{background:#e6f1ea}
+.cabinet-scene .scene{left:48%}
+.cabinet-scene .scene::after{display:none}
+.cabinet-scene .scene-img{object-fit:contain;object-position:center;padding:3% 6% 8% 0}
+.cabinet-scene .credit{bottom:2.5%;color:var(--deep);background:#f3f7f4}
+@media(min-width:961px){.cards:has(.card[data-id=t8][hidden]) #ai-grow-cabinet{order:1}}
+@media(max-width:740px){
+ .cabinet-scene .scene{left:0;aspect-ratio:1.72}
+ .cabinet-scene .scene-img{padding:0 0 38px}
+ .hero .slides{left:4%;bottom:6px;gap:1px;padding:0 4px;background:rgba(7,42,31,.68);border-radius:18px}
+ .hero .slides [aria-pressed]{width:21px;height:32px}
+ .hero .slides [aria-pressed=true]{width:32px}
+ .hero .slides [aria-pressed]::before{box-shadow:none}
+ #rotation{color:#fff;margin-left:1px;width:29px;height:32px}
+ #rotation:hover{background:transparent}
+ .hero .credit{max-width:calc(100% - 164px);bottom:8px;right:3%;line-height:1.28;text-align:right}
+ .cabinet-scene .credit{font-size:.7rem}
+}
