@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://www.quantumechoai.fun/zh.html">
 <meta property="og:image" content="https://www.quantumechoai.fun/images/hydroponics-tiers.webp">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="style.css?v=tiers-4">
+<link rel="stylesheet" href="style.css?v=auto-grow-13">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","url":"https://www.quantumechoai.fun/","name":"亦欧星球","alternateName":"Yiou Network","legalName":"亦欧网（广东）科技有限公司","email":"zhoujunzhong981@gmail.com","telephone":"+8617666060607","address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"广东省","addressLocality":"中山市","streetAddress":"五桂山街道龙井路2号金美怡产业园E座8楼808C"}}</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-56XCZV6Q"></script>
 <script>
@@ -67,7 +67,7 @@
      <span class="credit">红蓝白分层补光 · 示意图</span>
    </div>
    <div class="wrap hero-main">
-    <div class="hero-copy" aria-live="polite" aria-atomic="true">
+    <div class="hero-copy" aria-live="off" aria-atomic="true">
       <p class="eyebrow" data-zh="YIOU NETWORK" data-en="Horticultural equipment">YIOU NETWORK</p>
       <h1 class="grow-title">AI 自动可调<em>光谱植物灯</em></h1>
       <p class="supplier">
@@ -87,8 +87,10 @@
     <a class="btn border" id="catalogue" href="catalogues/yiou-zh.pdf" download="Yiou-产品选型手册.pdf"><svg class="i"><use href="#download"/></svg><span data-zh="下载产品手册" data-en="Catalogue PDF">下载产品手册</span></a></div>
     <div class="slides" role="group" aria-label="切换展示场景" data-en-label="Choose a scene" data-zh-label="切换展示场景">
       <button aria-label="红蓝白分层补光" data-en-label="Red, blue and white grow lights" data-zh-label="红蓝白分层补光" aria-pressed="true"></button>
+      <button aria-label="AI 全自动种植机" data-zh-label="AI 全自动种植机" data-en-label="Automated AI grow cabinet" aria-pressed="false"></button>
       <button aria-label="实验室育苗" data-en-label="Seedling research" data-zh-label="实验室育苗" aria-pressed="false"></button>
       <button aria-label="温室补光" data-en-label="Greenhouse lighting" data-zh-label="温室补光" aria-pressed="false"></button>
+      <button type="button" id="rotation" aria-label="暂停轮播" hidden><svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5 3h3.7v14H5zM11.3 3H15v14h-3.7z"/></svg></button>
     </div>
    </div>
  </section>
@@ -134,11 +136,24 @@
  </a>
  <a class="card" data-id="remote" data-group="control" data-image="remote-16" aria-haspopup="dialog" href="product-remote-zh.html">
   <span class="frame"><img src="images/remote-16.webp" alt="16 路物联网远程控制柜 · 产品示意图" loading="lazy"><span class="tag" aria-hidden="true" data-zh="示意图" data-en="Illustration">示意图</span></span>
-  <span class="card-info"><strong data-zh="16 路物联网远程控制柜" data-en="16-circuit remote cabinet">16 路物联网远程控制柜</strong><span data-zh="整柜最大负载 20 kW，可远程控制温室照明、通风和供水。" data-en="Control lights, ventilation and pumps remotely, up to 20 kW in total.">整柜最大负载 20 kW，可远程控制温室照明、通风和供水。</span><svg class="i" aria-hidden="true"><use href="#plus"/></svg></span>
+  <span class="card-info"><strong data-zh="16 路物联网远程控制柜" data-en="16-circuit remote cabinet">16 路物联网远程控制柜</strong><span data-zh="整柜最大负载 40 kW，可远程控制温室照明、通风和供水。" data-en="Control lights, ventilation and pumps remotely, up to 40 kW in total.">整柜最大负载 40 kW，可远程控制温室照明、通风和供水。</span><svg class="i" aria-hidden="true"><use href="#plus"/></svg></span>
  </a>
  <a class="card" data-id="units" data-group="growing" data-image="growing-units" aria-haspopup="dialog" href="product-units-zh.html">
   <span class="frame"><img src="images/growing-units.webp" alt="二至五层智能种植机 · 产品示意图" loading="lazy"><span class="tag" aria-hidden="true" data-zh="示意图" data-en="Illustration">示意图</span></span>
   <span class="card-info"><strong data-zh="多层智能种植机" data-en="Multi-tier growing units">多层智能种植机</strong><span data-zh="二至五层可选，提供 18–72 个种植位，另有 76 个育苗位。" data-en="Choose from 18 to 72 growing sites, plus a separate nursery with 76 sites.">二至五层可选，提供 18–72 个种植位，另有 76 个育苗位。</span><svg class="i" aria-hidden="true"><use href="#plus"/></svg></span>
+ </a>
+ <a class="card tent-feature" id="ai-grow-cabinet" data-id="ai-grow-cabinet" data-group="growing" data-image="ai-grow-cabinet" aria-haspopup="dialog" href="product-ai-grow-cabinet-zh.html">
+  <span class="frame"><img src="images/ai-grow-cabinet.png" alt="AI 全自动种植机 · 产品示意图" loading="lazy"><span class="tag" aria-hidden="true" data-zh="示意图" data-en="Illustration">示意图</span></span>
+  <span class="card-info">
+   <strong data-zh="AI 全自动种植机" data-en="Automated AI grow cabinet">AI 全自动种植机</strong>
+   <span class="tent-summary" data-zh="AI 每天监测蔬菜长势，自动调节光谱。您可以远程查看菜苗，调节柜内环境。" data-en="AI tracks growth daily and adjusts the light spectrum. Watch your crops and adjust growing conditions remotely.">AI 每天监测蔬菜长势，自动调节光谱。您可以远程查看菜苗，调节柜内环境。</span>
+   <span class="tent-facts">
+    <span><b>18</b><span data-zh="植物灯条" data-en="Light bars">植物灯条</span></span>
+    <span><b>6</b><span data-zh="AI 摄像头" data-en="AI cameras">AI 摄像头</span></span>
+    <span><b>6</b><span data-zh="水培盘" data-en="Trays">水培盘</span></span>
+   </span>
+   <svg class="i" aria-hidden="true"><use href="#plus"/></svg>
+  </span>
  </a>
  <a class="card" data-id="racks" data-group="growing" data-image="hydroponics" aria-haspopup="dialog" href="product-racks-zh.html">
   <span class="frame"><img src="images/hydroponics.webp" alt="多层水培架 · 示意图" loading="lazy"><span class="tag" aria-hidden="true" data-zh="示意图" data-en="Illustration">示意图</span></span>
@@ -184,8 +199,8 @@
  <section id="downloads" class="wrap block line download-row">
    <div><div class="eyebrow" lang="en">Downloads</div><h2 data-zh="资料下载" data-en="Product catalogues">资料下载</h2></div>
    <div class="dl-list">
-   <a href="catalogues/yiou-zh.pdf" download="Yiou-产品选型手册.pdf"><svg class="i"><use href="#file"/></svg><span>植物照明与智慧种植系统<small>中文 · 12 页 · PDF · 13.83 MB</small></span><svg class="i"><use href="#download"/></svg></a>
-   <a href="catalogues/yiou-en.pdf" download="Yiou-Grow-Lights-and-Indoor-Farms.pdf"><svg class="i"><use href="#file"/></svg><span>Grow Lights &amp; Indoor Farms<small>English · 12 pages · PDF · 13.55 MB</small></span><svg class="i"><use href="#download"/></svg></a>
+   <a href="catalogues/yiou-zh.pdf" download="Yiou-产品选型手册.pdf"><svg class="i"><use href="#file"/></svg><span>植物照明与智慧种植系统<small>中文 · 13 页 · PDF · 15.95 MB</small></span><svg class="i"><use href="#download"/></svg></a>
+   <a href="catalogues/yiou-en.pdf" download="Yiou-Grow-Lights-and-Indoor-Farms.pdf"><svg class="i"><use href="#file"/></svg><span>Grow Lights &amp; Indoor Farms<small>English · 13 pages · PDF · 15.66 MB</small></span><svg class="i"><use href="#download"/></svg></a>
    </div>
  </section>
  <section id="contact" class="contact"><div class="wrap split">
@@ -210,6 +225,7 @@
 <option value="unit-3" data-zh="三层智能种植机" data-en="Three-tier growing unit">三层智能种植机</option>
 <option value="unit-4" data-zh="四层智能种植机" data-en="Four-tier growing unit">四层智能种植机</option>
 <option value="unit-5" data-zh="五层智能种植机" data-en="Five-tier growing unit">五层智能种植机</option>
+<option value="ai-grow-cabinet" data-zh="AI 全自动种植机" data-en="Automated AI grow cabinet">AI 全自动种植机</option>
 <option value="racks" data-zh="多层水培种植架" data-en="Multi-tier hydroponic racks">多层水培种植架</option>
 <option value="container" data-zh="集装箱式移动植物工厂" data-en="Container farm">集装箱式移动植物工厂</option>
 <option value="barley" data-zh="大麦水培牧草系统" data-en="Hydroponic barley fodder system">大麦水培牧草系统</option>
@@ -247,6 +263,6 @@
  <img id="full" alt=""><div id="viewname"></div>
 </dialog>
 <div id="notice" role="status"></div>
-<script src="site.js?v=tiers-4"></script>
+<script src="site.js?v=cabinet-5"></script>
 </body>
 </html>

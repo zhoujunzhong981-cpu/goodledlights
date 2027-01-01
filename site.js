@@ -742,8 +742,8 @@ const products = [
       "16-circuit remote cabinet"
     ],
     "short": [
-      "整柜最大负载 20 kW，可远程控制温室照明、通风和供水。",
-      "Control lights, ventilation and pumps remotely, up to 20 kW in total."
+      "整柜最大负载 40 kW，可远程控制温室照明、通风和供水。",
+      "Control lights, ventilation and pumps remotely, up to 40 kW in total."
     ],
     "desc": [
       "通过手机或电脑启停温室设备。接入 RS-485 传感器后，还可远程查看环境数据。",
@@ -766,8 +766,8 @@ const products = [
           "Max. total load"
         ],
         [
-          "20 kW",
-          "20 kW"
+          "40 kW",
+          "40 kW"
         ]
       ],
       [
@@ -1149,6 +1149,142 @@ const products = [
     ]
   },
   {
+    "id": "ai-grow-cabinet",
+    "group": "growing",
+    "name": [
+      "AI 全自动种植机",
+      "Automated AI grow cabinet"
+    ],
+    "short": [
+      "AI 每天监测蔬菜长势，自动调节光谱。您可以远程查看菜苗，调节柜内环境。",
+      "AI tracks growth daily and adjusts the light spectrum. Watch your crops and adjust growing conditions remotely."
+    ],
+    "desc": [
+      "6 个 AI 摄像头每天监测作物长势，系统据此自动调节 18 条植物灯的光谱。您可以在柜体侧面的触摸屏上设置调肥、加温和加湿规则，让系统自动执行。",
+      "Six AI cameras monitor crop growth daily. The cabinet uses these images to adjust the spectrum of 18 light bars automatically. Set rules for nutrient dosing, heating and humidification on the side touchscreen."
+    ],
+    "specs": [
+      [
+        [
+          "尺寸（长 × 宽 × 高）",
+          "Dimensions (L × W × H)"
+        ],
+        [
+          "2860 × 780 × 2270 mm",
+          "2860 × 780 × 2270 mm"
+        ]
+      ],
+      [
+        [
+          "总功率",
+          "Total power"
+        ],
+        [
+          "约 3 kW",
+          "Approx. 3 kW"
+        ]
+      ],
+      [
+        [
+          "AI 调光谱植物灯",
+          "AI-controlled grow light bars"
+        ],
+        [
+          "18 条",
+          "18"
+        ]
+      ],
+      [
+        [
+          "AI 摄像头",
+          "AI cameras"
+        ],
+        [
+          "6 个",
+          "6"
+        ]
+      ],
+      [
+        [
+          "水培盘",
+          "Hydroponic trays"
+        ],
+        [
+          "6 个",
+          "6"
+        ]
+      ],
+      [
+        [
+          "循环水泵",
+          "Circulation pump"
+        ],
+        [
+          "1 个",
+          "1"
+        ]
+      ],
+      [
+        [
+          "调肥系统",
+          "Nutrient dosing system"
+        ],
+        [
+          "1 套",
+          "1"
+        ]
+      ],
+      [
+        [
+          "空调",
+          "Air conditioning unit"
+        ],
+        [
+          "1 套",
+          "1"
+        ]
+      ],
+      [
+        [
+          "新风系统",
+          "Fresh air ventilation system"
+        ],
+        [
+          "1 套",
+          "1"
+        ]
+      ],
+      [
+        [
+          "本地触摸屏",
+          "Local touchscreen"
+        ],
+        [
+          "设置调肥、加温和加湿的自动运行规则",
+          "Set rules for automatic nutrient dosing, heating and humidification"
+        ]
+      ],
+      [
+        [
+          "远程控制",
+          "Remote access"
+        ],
+        [
+          "联网后可随时查看实时画面，调节种植环境",
+          "Watch a live video feed and adjust growing conditions from anywhere with an internet connection"
+        ]
+      ]
+    ],
+    "ask": [
+      "需要种植指导时，亦欧星球可与种植专家一起远程查看作物长势，协助您调节光谱、温度和施肥量。",
+      "Yiou works with cultivation experts who can check your crops remotely and help fine-tune the light spectrum, temperature and nutrient doses."
+    ],
+    "images": [
+      "ai-grow-cabinet"
+    ],
+    "page": 10
+  },
+  {
     "id": "racks",
     "name": [
       "多层水培种植架",
@@ -1226,7 +1362,7 @@ const products = [
       "rack-model",
       "canopy-ppfd"
     ],
-    "page": 10
+    "page": 11
   },
   {
     "id": "container",
@@ -1239,8 +1375,8 @@ const products = [
       "Fit the container, racks and aisle to your space and crop."
     ],
     "desc": [
-      "根据可用空间、作物和计划日产量定制保温冷藏集装箱，确定种植架布局与操作通道宽度。叶菜水培区可循环供给营养液，并按区域设置补光时段。详见产品册第 11 页。",
-      "We size the insulated, refrigerated container and plan the rack layout and aisle width around your available space, crop and daily harvest target. For leafy greens, the system recirculates nutrient solution and lets you schedule lighting by zone. See page 11 of the catalogue."
+      "根据可用空间、作物和计划日产量定制保温冷藏集装箱，确定种植架布局与操作通道宽度。叶菜水培区可循环供给营养液，并按区域设置补光时段。详见产品册第 12 页。",
+      "We size the insulated, refrigerated container and plan the rack layout and aisle width around your available space, crop and daily harvest target. For leafy greens, the system recirculates nutrient solution and lets you schedule lighting by zone. See page 12 of the catalogue."
     ],
     "specs": [
       [
@@ -1305,7 +1441,7 @@ const products = [
       "vertical",
       "barley-trays"
     ],
-    "page": 11
+    "page": 12
   },
   {
     "id": "barley",
@@ -1373,10 +1509,21 @@ const products = [
       "barley",
       "container-interior"
     ],
-    "page": 11
+    "page": 12
   }
 ];
 const photos = {
+  "ai-grow-cabinet": {
+    "title": [
+      "AI 全自动种植机",
+      "Automated AI grow cabinet"
+    ],
+    "credit": [
+      "产品示意图",
+      "Product illustration"
+    ],
+    "ext": "png"
+  },
   "hydroponics-tiers": {
     "title": ["红蓝白分层补光", "Red, blue & white LEDs"],
     "credit": ["示意图", "Illustration"],
@@ -1745,6 +1892,7 @@ const photos = {
 };
 const scenes = [
   {image:'hydroponics-tiers', title:[["AI 自动可调", "光谱植物灯"], ["AI Grow Lights ", "with Automatic Spectrum Control"]], intro:["在智能种植帐篷内，AI 分析 4 个摄像头拍摄的作物图像，自动调节 10 条植物灯的光谱。", "In our smart grow tent, AI uses crop images from four cameras to adjust the spectrum of ten LED light bars."],action:['探索产品','Explore products'],filter:'all'},
+  {image:'ai-grow-cabinet', title:[['AI 全自动','种植机'],['Automated AI','Grow Cabinet']], intro:['6 个摄像头每天监测作物长势，系统自动调整 18 条植物灯的光谱。您还可以远程查看作物、调节温度和施肥量。','Six cameras monitor plant growth each day. AI adjusts the spectrum of 18 lights, while you can check on crops and fine-tune the climate remotely.'],action:['查看种植机','View cabinet'],filter:'growing',product:'ai-grow-cabinet'},
   {image:'nursery',title:[['育苗补光','分区独立调节'],['Lighting for','seedling racks']],intro:['三路 T8 可调白、红、蓝光，五路款还可调紫光和远红光。育苗区与成株区可以分别设置补光时段。','Choose a three-channel T8 for white, red and blue light, or add violet and far-red with the five-channel model.'],action:['查看植物灯','View lights'],filter:'lighting'},
   {image:'greenhouse',title:[['温室补光','手机调节光色'],['Lighting for','greenhouses']],intro:['通过手机调节圆形植物灯的亮度与光色。告诉我们作物种类、覆盖面积和安装高度，方便选配灯具。','Control the brightness and colour of circular grow lights from your phone. We can help size your fixtures for the crop and mounting height.'],action:['查看植物灯','View lights'],filter:'lighting'}
 ];
@@ -1752,7 +1900,7 @@ const langParam=new URLSearchParams(location.search).get('lang');
 let chosenTier = null;
 let lang = langParam==='zh'||(langParam!=='en'&&document.documentElement.lang.startsWith('zh'))?0:1, scene=0, application=0, current=null, imgIndex=0;
 const t=pair=>pair[lang];
-const imgURL=key=> 'images/'+key+'.webp';
+const imgURL=key=> 'images/'+key+'.'+(photos[key].ext || 'webp');
 const pdfURL=code=> 'catalogues/yiou-'+code+'.pdf';
 const byID=key=>products.find(product=>product.id===key);
 const caption=key=>[t(photos[key].title),t(photos[key].credit)].filter(Boolean).join(' · ');
@@ -1775,20 +1923,87 @@ function track(){
 }
 let scheduled=false;
 window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(()=>{track();scheduled=false})}},{passive:true});
+const hero=$('.hero'), sceneCopy=$('.hero-copy'), playButton=$('#rotation');
+const slideButtons=all('.slides button[aria-pressed]');
+const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+let paused=reduceMotion.matches, inView=true, rotationTimer;
+const sceneDelay=5000;
+function setPlayback(){
+ const label=paused?t(['继续轮播','Resume slideshow']):t(['暂停轮播','Pause slideshow']);
+ playButton.hidden=false;
+ playButton.setAttribute('aria-label',label);
+ playButton.title=label;
+ playButton.querySelector('path').setAttribute('d',paused?'M5 3L17 10 5 17Z':'M5 3h3.7v14H5zM11.3 3H15v14h-3.7z');
+ sceneCopy.setAttribute('aria-live',paused?'polite':'off');
+}
+function scheduleSlide(){
+ clearTimeout(rotationTimer);
+ if (paused || document.hidden || !inView) return;
+ const next=(scene+1)%scenes.length;
+ const preload=new Image();
+ preload.src=imgURL(scenes[next].image);
+ rotationTimer=setTimeout(()=>{
+  if(!product.open && !viewer.open && !nav.classList.contains('open') && !hero.querySelector('a:focus-visible')){
+   selectScene(next);
+  }else scheduleSlide();
+ },sceneDelay);
+}
+function selectScene(i){
+ scene=i;
+ updateScene();
+}
+playButton.onclick=()=>{paused=!paused;setPlayback();scheduleSlide()};
+reduceMotion.addEventListener('change',e=>{paused=e.matches;setPlayback();scheduleSlide()});
+document.addEventListener('visibilitychange',scheduleSlide);
+if ('IntersectionObserver' in window){
+ new IntersectionObserver(([entry])=>{
+  if(inView!==entry.isIntersecting){inView=entry.isIntersecting;scheduleSlide()}
+ }).observe(hero);
+}
+// Reserve the tallest caption so the links below it stay still during rotation.
+function fitScenes(){
+ const probe=sceneCopy.cloneNode(true);
+ probe.removeAttribute('aria-live');
+ probe.setAttribute('aria-hidden','true');
+ probe.style.cssText='position:absolute;visibility:hidden;pointer-events:none;min-height:0;width:'+sceneCopy.getBoundingClientRect().width+'px';
+ sceneCopy.after(probe);
+ let height=0;
+ scenes.forEach((item,i)=>{
+  const h=probe.querySelector('h1'), lines=t(item.title);
+  h.classList.toggle('grow-title',i<2);
+  h.replaceChildren(lines[0],Object.assign(document.createElement('em'),{textContent:lines[1]}));
+  probe.querySelector('.intro').textContent=t(item.intro);
+  height=Math.max(height,probe.offsetHeight);
+ });
+ probe.remove();
+ sceneCopy.style.minHeight=height+'px';
+}
+let sceneResize;
+window.addEventListener('resize',()=>{cancelAnimationFrame(sceneResize);sceneResize=requestAnimationFrame(fitScenes)});
+document.fonts?.ready.then(fitScenes);
 function updateScene(){
  const s=scenes[scene], nodes=t(s.title);
  const heading=$('.hero h1');
- heading.classList.toggle('grow-title',scene===0);
+ heading.classList.toggle('grow-title',scene<2);
  heading.replaceChildren(nodes[0],Object.assign(document.createElement('em'),{textContent:nodes[1]}));
  $('.intro').textContent=t(s.intro);
  $('#explore').textContent=t(s.action);
+ $('#explore').href=s.product?productURL(s.product):'#products';
  const pic=$('.scene-img');
- if(pic.getAttribute('src')!==imgURL(s.image))pic.src=imgURL(s.image);
+ if(pic.getAttribute('src')!==imgURL(s.image)){
+  pic.src=imgURL(s.image);
+  if(!reduceMotion.matches){
+   pic.animate([{opacity:.25},{opacity:1}],{duration:460,easing:'ease-out'});
+   sceneCopy.animate([{opacity:.45},{opacity:1}],{duration:350,easing:'ease-out'});
+  }
+ }
+ hero.classList.toggle('cabinet-scene',s.image==='ai-grow-cabinet');
  pic.alt=photos[s.image].alt?t(photos[s.image].alt):caption(s.image);
  $('.credit').textContent=caption(s.image);
- all('.slides button').forEach((button,i)=>press(button,i===scene));
+ slideButtons.forEach((button,i)=>press(button,i===scene));
+ setPlayback();scheduleSlide();
 }
-all('.slides button').forEach((button,i)=>button.onclick=()=>{scene=i;updateScene()});
+slideButtons.forEach((button,i)=>button.onclick=()=>selectScene(i));
 function swipe(el,fn){
  let start=null;
  el.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
@@ -1799,13 +2014,13 @@ function swipe(el,fn){
   start=null;
  },{passive:true});
 }
-swipe($('.hero'),dir=>{scene=(scene+dir+scenes.length)%scenes.length;updateScene()});
+swipe(hero,dir=>selectScene((scene+dir+scenes.length)%scenes.length));
 function filter(tag){
  all('.filters button').forEach(b=>press(b,b.dataset.filter===tag));
  all('.card').forEach(card=>card.hidden=tag!=='all'&&card.dataset.group!==tag);
 }
 all('.filters button').forEach(b=>b.onclick=()=>filter(b.dataset.filter));
-$('#explore').onclick=()=>filter(scenes[scene].filter);
+$('#explore').onclick=()=>{if(!scenes[scene].product)filter(scenes[scene].filter)};
 function picture(button,key,short=false){
  const image=button.querySelector('img'), title=caption(key);
  button.dataset.photo=key;
@@ -1964,7 +2179,7 @@ function localize(){
   b.querySelector('img').alt=caption(b.dataset.image);
   b.href=productURL(b.dataset.id);
  });
- updateScene();showPlan(application);makeDraft();track();
+ fitScenes();updateScene();showPlan(application);makeDraft();track();
 }
 function updateAddress(){
  if(!/^https?:$/.test(location.protocol))return;
