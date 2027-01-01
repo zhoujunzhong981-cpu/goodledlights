@@ -1377,6 +1377,11 @@ const products = [
   }
 ];
 const photos = {
+  "hydroponics-tiers": {
+    "title": ["红蓝白分层补光", "Red, blue & white LEDs"],
+    "credit": ["示意图", "Illustration"],
+    "alt": ["多层水培架，上层红光、中层蓝光、下层白光", "Hydroponic racks with red grow lights on the top tier, blue on the middle tier and white on the bottom tier"]
+  },
   "hydroponics": {
     "title": [
       "多层水培架",
@@ -1739,7 +1744,7 @@ const photos = {
   }
 };
 const scenes = [
-  {image:'hydroponics', title:[["AI 自动可调", "光谱植物灯"], ["AI Grow Lights ", "with Automatic Spectrum Control"]], intro:["在智能种植帐篷内，AI 分析 4 个摄像头拍摄的作物图像，自动调节 10 条植物灯的光谱。", "In our smart grow tent, AI uses crop images from four cameras to adjust the spectrum of ten LED light bars."],action:['探索产品','Explore products'],filter:'all'},
+  {image:'hydroponics-tiers', title:[["AI 自动可调", "光谱植物灯"], ["AI Grow Lights ", "with Automatic Spectrum Control"]], intro:["在智能种植帐篷内，AI 分析 4 个摄像头拍摄的作物图像，自动调节 10 条植物灯的光谱。", "In our smart grow tent, AI uses crop images from four cameras to adjust the spectrum of ten LED light bars."],action:['探索产品','Explore products'],filter:'all'},
   {image:'nursery',title:[['育苗补光','分区独立调节'],['Lighting for','seedling racks']],intro:['三路 T8 可调白、红、蓝光，五路款还可调紫光和远红光。育苗区与成株区可以分别设置补光时段。','Choose a three-channel T8 for white, red and blue light, or add violet and far-red with the five-channel model.'],action:['查看植物灯','View lights'],filter:'lighting'},
   {image:'greenhouse',title:[['温室补光','手机调节光色'],['Lighting for','greenhouses']],intro:['通过手机调节圆形植物灯的亮度与光色。告诉我们作物种类、覆盖面积和安装高度，方便选配灯具。','Control the brightness and colour of circular grow lights from your phone. We can help size your fixtures for the crop and mounting height.'],action:['查看植物灯','View lights'],filter:'lighting'}
 ];
@@ -1778,7 +1783,8 @@ function updateScene(){
  $('.intro').textContent=t(s.intro);
  $('#explore').textContent=t(s.action);
  const pic=$('.scene-img');
- if(pic.getAttribute('src')!==imgURL(s.image))pic.src=imgURL(s.image);pic.alt=caption(s.image);
+ if(pic.getAttribute('src')!==imgURL(s.image))pic.src=imgURL(s.image);
+ pic.alt=photos[s.image].alt?t(photos[s.image].alt):caption(s.image);
  $('.credit').textContent=caption(s.image);
  all('.slides button').forEach((button,i)=>press(button,i===scene));
 }
