@@ -1739,7 +1739,7 @@ const photos = {
   }
 };
 const scenes = [
-  {image:'hydroponics', title:[['植物照明与','智慧种植系统'],['Grow lights &','indoor farms']], intro:['从育苗架补光到整舱水培，亦欧提供可调光谱植物灯、分区控制柜和移动种植设备。','From seedling racks to container farms, we build adjustable LED grow lights, lighting controls and hydroponic systems.'],action:['探索产品','Explore products'],filter:'all'},
+  {image:'hydroponics', title:[["AI 自动可调", "光谱植物灯"], ["AI Grow Lights ", "with Automatic Spectrum Control"]], intro:["在智能种植帐篷内，AI 分析 4 个摄像头拍摄的作物图像，自动调节 10 条植物灯的光谱。", "In our smart grow tent, AI uses crop images from four cameras to adjust the spectrum of ten LED light bars."],action:['探索产品','Explore products'],filter:'all'},
   {image:'nursery',title:[['育苗补光','分区独立调节'],['Lighting for','seedling racks']],intro:['三路 T8 可调白、红、蓝光，五路款还可调紫光和远红光。育苗区与成株区可以分别设置补光时段。','Choose a three-channel T8 for white, red and blue light, or add violet and far-red with the five-channel model.'],action:['查看植物灯','View lights'],filter:'lighting'},
   {image:'greenhouse',title:[['温室补光','手机调节光色'],['Lighting for','greenhouses']],intro:['通过手机调节圆形植物灯的亮度与光色。告诉我们作物种类、覆盖面积和安装高度，方便选配灯具。','Control the brightness and colour of circular grow lights from your phone. We can help size your fixtures for the crop and mounting height.'],action:['查看植物灯','View lights'],filter:'lighting'}
 ];
@@ -1772,7 +1772,9 @@ let scheduled=false;
 window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(()=>{track();scheduled=false})}},{passive:true});
 function updateScene(){
  const s=scenes[scene], nodes=t(s.title);
- $('.hero h1').replaceChildren(nodes[0],Object.assign(document.createElement('em'),{textContent:nodes[1]}));
+ const heading=$('.hero h1');
+ heading.classList.toggle('grow-title',scene===0);
+ heading.replaceChildren(nodes[0],Object.assign(document.createElement('em'),{textContent:nodes[1]}));
  $('.intro').textContent=t(s.intro);
  $('#explore').textContent=t(s.action);
  const pic=$('.scene-img');
@@ -1935,8 +1937,8 @@ const hints=all('[data-zh-placeholder]').map(n=>[n,[n.dataset.zhPlaceholder,n.da
 function localize(){
  const chosen=interest.value;
  document.documentElement.lang=lang?'en':'zh-CN';
- document.title=t(["亦欧星球 | 植物照明与智慧种植系统", "Yiou Network | LED Grow Lights & Indoor Farming Systems"]);
- const description=t(["了解亦欧星球的三路与五路 T8 植物灯、80 W UFO 植物灯、智能控制柜、室内种植帐篷、多层水培架和集装箱植物工厂。查看产品参数，下载中英文选型手册。", "Compare Yiou LED grow lights, lighting controls, smart grow tents, hydroponic racks and container farms. View specifications and download the product catalogue."]);
+ document.title=t(["AI 自动可调光谱植物灯 | 亦欧星球", "AI Grow Lights with Automatic Spectrum Control | Yiou Network"]);
+ const description=t(["亦欧星球 AI 自动可调光谱植物灯根据作物图像自动调节光谱。查看智能种植帐篷、T8 植物灯、光谱控制柜和室内水培系统的产品参数，下载中英文手册。", "Yiou AI grow lights adjust the light spectrum automatically based on crop images. Explore smart grow tents, LED grow lights, controls and hydroponic systems."]);
  $('meta[name=description]').content=description;
  $('meta[property="og:title"]').content=document.title;
  $('meta[property="og:description"]').content=description;
